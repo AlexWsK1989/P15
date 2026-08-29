@@ -61,4 +61,3 @@ public class Main {
         calculationOfDelivery(500);
     }
 }
-
